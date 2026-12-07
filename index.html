@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#f8f4ed" />
+    <title>Тортинка’фе — торты к празднику в Вологде · дизайн-концепт</title>
+    <meta
+      name="description"
+      content="Интерактивный концепт для вологодской кондитерской. Посмотрите начинки и соберите пример заявки на торт."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/fonts/faces.css" />
+    <link rel="stylesheet" href="site.css" />
+    <link rel="stylesheet" href="builder.css" />
+    <script defer src="site.js"></script>
+    <script defer src="builder.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">К содержанию</a>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arr" viewBox="0 0 24 24">
+        <path d="M4 12h15m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="diag" viewBox="0 0 24 24">
+        <path d="M5 19 18 6M6 6h12v12" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 4v15m-6-6 6 6 6-6" />
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
+        <circle cx="12" cy="10" r="2.3" />
+      </symbol>
+      <symbol id="slice" viewBox="0 0 54 52">
+        <path
+          d="M4 46h46M8 42l3-21 29 6 4 15H8Zm3-21 21-9 8 15M10 32c4-4 8 4 13 1s8 5 18 1"
+        />
+        <circle cx="31.5" cy="10" r="3.4" />
+        <path d="M33 7c1-3 3-5 6-5" />
+      </symbol>
+    </svg>
+    <header class="mast">
+      <div class="mast-in wrap">
+        <a
+          class="brand"
+          href="#main"
+          aria-label="Тортинка’фе, дизайн-концепт, начало страницы"
+          ><svg aria-hidden="true"><use href="#slice" /></svg
+          ><span class="brand-lockup"
+            ><span class="wordmark">Тортинка’фе</span
+            ><small>Дизайн-концепт</small></span
+          ></a
+        >
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#flavours">Начинки</a><a href="#details">Как заказать</a
+          ><a href="#location">Контакты</a>
+        </nav>
+        <a class="nav-cta" href="#order"
+          >Собрать торт <svg aria-hidden="true"><use href="#diag" /></svg
+        ></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="cover wrap" aria-labelledby="cover-title">
+        <div class="cover-copy">
+          <h1 id="cover-title">
+            Торт для <br />вашего<br /><em>праздника.</em>
+          </h1>
+          <p class="cover-intro">
+            Кафе-кондитерская в Вологде. Выберите начинку и расскажите, какой
+            торт вы хотите поставить на праздничный стол.
+          </p>
+          <div class="cover-actions">
+            <a href="#order" class="solid-btn"
+              >Собрать свой торт
+              <svg aria-hidden="true"><use href="#arr" /></svg></a
+            ><a class="mobile-tastes" href="#flavours"
+              >Начинки <svg aria-hidden="true"><use href="#down" /></svg
+            ></a>
+          </div>
+        </div>
+        <figure class="cover-photo">
+          <div class="cover-window">
+            <img
+              class="hero-img"
+              src="assets/hero-raspberry.webp"
+              srcset="
+                assets/hero-raspberry-640.webp  640w,
+                assets/hero-raspberry.webp     1101w
+              "
+              sizes="(max-width: 700px) 95vw, 52vw"
+              width="1101"
+              height="1375"
+              alt="Сливочный торт с горкой свежей малины в тёплом свете"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption>
+            Малина и сливки <span>Пример оформления</span>
+          </figcaption>
+        </figure>
+        <a class="cover-foot" href="#flavours"
+          ><svg aria-hidden="true"><use href="#down" /></svg> Посмотреть в
+          разрезе</a
+        >
+      </section>
+
+      <section id="flavours" class="tasting wrap" aria-labelledby="taste-title">
+        <div class="section-title">
+          <h2 id="taste-title">Внутри <em>торта.</em></h2>
+          <p>
+            Три начинки из меню кондитерской. <br />Посмотрите разрез и выберите
+            свою.
+          </p>
+        </div>
+        <div class="tasting-grid">
+          <div class="taste-sticky">
+            <div class="taste-stage" aria-hidden="true">
+              <img
+                class="taste-layer current"
+                src="assets/flavor-velvet.webp"
+                width="623"
+                height="623"
+                alt=""
+              /><img
+                class="taste-layer"
+                src="assets/flavor-snickers.webp"
+                width="623"
+                height="623"
+                loading="lazy"
+                alt=""
+              /><img
+                class="taste-layer"
+                src="assets/flavor-plombir.webp"
+                width="623"
+                height="623"
+                loading="lazy"
+                alt=""
+              />
+            </div>
+            <nav class="taste-index" aria-label="Перейти к начинке">
+              <a href="#taste-velvet" aria-current="true">Бархат</a
+              ><a href="#taste-snickers">Сникерс</a
+              ><a href="#taste-plombir">Пломбир</a>
+            </nav>
+          </div>
+          <div class="taste-notes">
+            <article class="note is-current" id="taste-velvet">
+              <div class="note-img">
+                <img
+                  src="assets/flavor-velvet.webp"
+                  loading="lazy"
+                  width="623"
+                  height="623"
+                  alt="Разрез торта с красными коржами и белым кремом"
+                />
+              </div>
+              <div class="note-text">
+                <p class="taste-count" aria-label="Первая начинка из трёх">
+                  01 <i>/</i> 03
+                </p>
+                <h3>Красный <br /><em>бархат</em></h3>
+                <p>Алый бисквит на кефире и прослойки сливочного крем-чиза.</p>
+                <a href="#order" class="ink-link" data-flavour="velvet"
+                  >Выбрать эту начинку
+                  <svg aria-hidden="true"><use href="#arr" /></svg
+                ></a>
+              </div>
+            </article>
+            <article class="note" id="taste-snickers">
+              <div class="note-img">
+                <img
+                  src="assets/flavor-snickers.webp"
+                  loading="lazy"
+                  width="623"
+                  height="623"
+                  alt="Разрез шоколадного торта в карамельных тонах"
+                />
+              </div>
+              <div class="note-text">
+                <p class="taste-count" aria-label="Вторая начинка из трёх">
+                  02 <i>/</i> 03
+                </p>
+                <h3><em>Сникерс</em></h3>
+                <p>
+                  Шоколадный вариант для праздничного стола. Пожелания к составу
+                  и декору можно указать в заявке.
+                </p>
+                <a href="#order" class="ink-link" data-flavour="snickers"
+                  >Выбрать эту начинку
+                  <svg aria-hidden="true"><use href="#arr" /></svg
+                ></a>
+              </div>
+            </article>
+            <article class="note" id="taste-plombir">
+              <div class="note-img">
+                <img
+                  src="assets/flavor-plombir.webp"
+                  loading="lazy"
+                  width="623"
+                  height="623"
+                  alt="Светлый бисквит с кремом под тонким слоем шоколада"
+                />
+              </div>
+              <div class="note-text">
+                <p class="taste-count" aria-label="Третья начинка из трёх">
+                  03 <i>/</i> 03
+                </p>
+                <h3><em>Пломбир</em></h3>
+                <p>
+                  Светлый бисквит, масляно-заварной крем и шоколадный ганаш.
+                </p>
+                <a href="#order" class="ink-link" data-flavour="plombir"
+                  >Выбрать эту начинку
+                  <svg aria-hidden="true"><use href="#arr" /></svg
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="details" class="process" aria-labelledby="process-title">
+        <div class="process-grid wrap">
+          <div class="process-art">
+            <img
+              src="assets/atelier.webp"
+              width="623"
+              height="623"
+              loading="lazy"
+              alt="Кондитер наносит крем на торт"
+            />
+          </div>
+          <div class="process-copy">
+            <h2 id="process-title">Успеть <br /><em>к празднику.</em></h2>
+            <p>
+              Кондитерская просит заранее выбрать дату. Оставьте время на
+              оформление и согласование деталей.
+            </p>
+            <dl class="timings">
+              <div>
+                <dt>Праздничный торт</dt>
+                <dd>за 5 дней</dd>
+              </div>
+              <div>
+                <dt>Свадебный торт</dt>
+                <dd>за 10 дней</dd>
+              </div>
+            </dl>
+            <a href="#order" class="process-link"
+              >Подобрать дату <svg aria-hidden="true"><use href="#arr" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="order wrap" id="order" aria-labelledby="order-title">
+        <div class="section-title">
+          <h2 id="order-title">Соберите <em>свой торт.</em></h2>
+          <p>
+            Повод, начинка и оформление — <br />в одной заявке для кондитера.
+          </p>
+        </div>
+        <div id="cake-builder"></div>
+        <noscript
+          >Для конструктора заявки включите JavaScript. Посмотреть начинки и
+          адрес можно без него.</noscript
+        >
+      </section>
+    </main>
+    <footer id="location">
+      <div class="wrap">
+        <div class="foot-top">
+          <div>
+            <div class="foot-brand">Тортинка’фе</div>
+            <p>Кафе-кондитерская в Вологде</p>
+          </div>
+          <address>
+            ул. Ленинградская, 146<br />Ежедневно с 09:00 до 20:00<br /><a
+              class="foot-map"
+              href="https://yandex.ru/maps/org/tortinkafe/1087001964/"
+              target="_blank"
+              rel="noopener"
+              >Посмотреть на карте
+              <svg aria-hidden="true"><use href="#diag" /></svg
+            ></a>
+          </address>
+        </div>
+        <div class="foot-bottom">
+          <p>
+            Независимый дизайн-концепт. Фотографии иллюстративные.<br />Демо-заявки
+            сохраняются только в этом браузере.
+          </p>
+          <a href="owner.html"
+            >Кабинет кондитера · демо
+            <svg aria-hidden="true"><use href="#diag" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
